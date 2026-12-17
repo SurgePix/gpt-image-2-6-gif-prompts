@@ -8,8 +8,6 @@ Copy a prompt to animate a character, turn a still into a reaction sticker, or s
 
 [![SurgePix GPT Image 2.6 GIF prompt gallery preview](assets/gallery-en.gif)](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)
 
-[View the original GIF](https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/SurgePix-GPT-Image-2.6-Gallery-EN-Web.gif)
-
 ## Copy-ready GIF prompts
 
 These are reusable prompt templates. Linked examples illustrate the effect or workflow and may use different wording or artwork. For image-to-GIF recipes, upload your own reference image.

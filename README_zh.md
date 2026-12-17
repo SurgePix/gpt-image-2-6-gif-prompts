@@ -8,8 +8,6 @@
 
 [![SurgePix GPT Image 2.6 GIF 提示词画廊预览](assets/gallery-zh.gif)](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)
 
-[???? GIF](https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/SurgePix-GPT-Image-2.6-Gallery-ZH-Web.gif)
-
 ## 可复制的 GIF 提示词
 
 以下是方便改写和复用的模板。链接里的作品用于参考效果和制作思路，原作可能使用了不同的措辞或素材。图生 GIF 请选择自己的参考图。
