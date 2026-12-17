@@ -6,7 +6,7 @@ Copy a prompt to animate a character, turn a still into a reaction sticker, or s
 
 **[Explore the interactive GIF gallery on SurgePix](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)**
 
-[![SurgePix’s purple mascot crying in a looping reaction GIF](https://surgepix.ai/resources/motion-examples/surgepix-cry.gif)](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
+[![SurgePix’s purple mascot crying in a looping reaction GIF](https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/SurgePix-GPT-Image-2.6-Gallery-EN-Web.gif)(https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
 
 ## Copy-ready GIF prompts
 
