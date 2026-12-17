@@ -6,7 +6,7 @@
 
 **[前往 SurgePix 浏览互动 GIF 案例库](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)**
 
-[![SurgePix 紫色吉祥物大哭表情包](https://surgepix.ai/resources/motion-examples/surgepix-cry.gif)](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
+[![SurgePix GPT Image 2.6 GIF 提示词画廊预览](https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/SurgePix-GPT-Image-2.6-Gallery-ZH-Web.gif)](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
 
 ## 可复制的 GIF 提示词
 
