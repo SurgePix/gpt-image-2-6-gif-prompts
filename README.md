@@ -51,7 +51,7 @@ Use the same mascot reference across the WeChat sticker pack. Replace [ACTION AN
 </table>
 
 ```text
-Use the uploaded mascot as the reference for one looping WeChat sticker. Center the whole character and keep its purple speech-bubble outline, white face, pink cheeks, black limbs, and white sticker border. Use a fixed camera, a transparent background, and no captions. Animate [ACTION AND EXPRESSION] as a single reaction, such as a thumbs-up, salute, wave, heart gesture, laugh, cry, bow, or surprise. Return to the opening pose to close the loop.
+Create one seamlessly looping GIF for a coordinated reaction sticker pack based on the purple SurgePix mascot in the uploaded reference. Show the full mascot centered with room to move. Keep its purple speech-bubble silhouette, white face, rosy cheeks, black limbs, and thick white sticker border consistent across variants. Use clean cartoon outlines, a fixed camera, a transparent background, and no text. Animate [ACTION AND EXPRESSION] as one readable gesture or expression. If no action is specified, use a friendly wave. Add props only when the chosen action needs one, such as a glossy heart for the heart-holding reaction. Keep the rest of the pose stable where the action allows it, then return to the starting pose for a smooth loop.
 ```
 
 ### Basketball shot from a storyboard
@@ -75,7 +75,7 @@ Use your own reference panels to define the order of the poses. [Watch the relat
 </table>
 
 ```text
-Animate the uploaded basketball storyboard as a short GIF. Follow the reference panels from the wind-up through the release and follow-through. Keep the player’s outfit and proportions consistent. Give the ball a clear arc, keep the camera fixed, and hold briefly on the last pose.
+创建一个gif，按照附图的动作顺序生成。
 ```
 
 ### I'm Not Listening: Animal reaction GIFs
@@ -94,7 +94,11 @@ Text-to-GIF. Replace [animal] with the baby animal you want to animate. The four
 </table>
 
 ```text
-Create a 16-frame looping reaction GIF of a fluffy baby [animal] facing the camera. It uses one paw to pop off both ears like detachable toy pieces, then tosses them toward the upper left. The ears spin out of frame. The animal lowers its paw, looks pleased, then cuts back to the opening pose with both ears in place. Keep character design, framing, and lighting consistent against an off-white background. Keep it playful and injury-free, with no captions or watermark.
+制作一个 16 帧的循环反应 GIF，主题是「我不想听」。主角为一只【填写动物】幼崽，毛发写实蓬松，体型圆润。固定正面半身镜头，双爪入画，头顶和左上方留空。背景为无缝米白，使用柔和散射光。
+
+第 1–3 帧：幼崽面无表情，抬起一只前爪。第 4–6 帧：用这只爪把两只耳朵同时取下，像摘下玩偶配件，头部仍完整覆毛。第 7–10 帧：把两只耳朵抛往画面左上角，让它们各自旋转，辅以简短的手绘运动线。第 11–14 帧：耳朵飞出画面，幼崽放下爪子，露出满意的神情。最后两帧保持姿势，然后直接切回双耳完好的首帧。
+
+始终保持角色外形、毛色和光线一致。另一只前爪留在胸口，飞出的耳朵保留原有形状和毛色。整体是无伤害的卡通笑点，画面不出现伤口、文字或水印。
 ```
 
 ### Brand launch reel
@@ -118,7 +122,7 @@ Upload artwork in the order you want it to appear. Try four panels for the first
 </table>
 
 ```text
-Turn the uploaded four-panel brand storyboard into a short GIF. Show one card at a time in reading order, from top left to bottom right. Use clean cuts and give viewers time to read each card. Preserve the art, logo, and palette. End on the hero card before looping to the first card.
+创建一个gif，内容是按顺序参考附图每一格内容生成品牌快闪卡。
 ```
 
 ### Character walk cycle
@@ -135,7 +139,7 @@ These two walk cycles are sprite-gen examples. The underlying model is undisclos
 </table>
 
 ```text
-Animate the uploaded character walking in place in a looping GIF. Use a fixed camera. Alternate left and right steps at an even pace, with the arms swinging opposite the legs. Keep footfalls on the same ground line and preserve the character’s proportions, outline, and colors. Complete a full gait cycle and return to the starting pose. Keep the GIF free of captions and watermarks.
+Turn the uploaded character drawing into a seamless 12-frame idle GIF for a game sprite. Keep the whole character centered on a transparent square canvas with the feet anchored to the same baseline. Let the shoulders rise slightly for the first six frames and settle for the next six. Add one brief blink. Keep the colors, outline, proportions and camera fixed. Match the final pose to the opening pose without a pause. Export a looping GIF with no text or watermark.
 ```
 
 ## Tips for smoother loops

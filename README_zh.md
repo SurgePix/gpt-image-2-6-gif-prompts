@@ -51,7 +51,7 @@
 </table>
 
 ```text
-用上传的吉祥物参考图制作一张循环微信表情包。角色完整居中，保留紫色对话框轮廓、白色脸部、粉色腮红、黑色四肢和白色描边。固定镜头，用透明背景，不加字幕。只表现「动作和表情」，例如点赞、敬礼、挥手、举爱心、大笑、大哭、鞠躬或惊喜。动作完成后回到起始姿势。
+Create one seamlessly looping GIF for a coordinated reaction sticker pack based on the purple SurgePix mascot in the uploaded reference. Show the full mascot centered with room to move. Keep its purple speech-bubble silhouette, white face, rosy cheeks, black limbs, and thick white sticker border consistent across variants. Use clean cartoon outlines, a fixed camera, a transparent background, and no text. Animate [ACTION AND EXPRESSION] as one readable gesture or expression. If no action is specified, use a friendly wave. Add props only when the chosen action needs one, such as a glossy heart for the heart-holding reaction. Keep the rest of the pose stable where the action allows it, then return to the starting pose for a smooth loop.
 ```
 
 ### 投篮分镜 GIF
@@ -75,7 +75,7 @@
 </table>
 
 ```text
-把上传的投篮分镜做成短 GIF。按参考图顺序表现蓄力、出手和投篮后的跟随动作。保持球员服装和比例一致，让篮球有清晰的飞行弧线。固定镜头，最后一个姿势短暂停留。
+创建一个gif，按照附图的动作顺序生成。
 ```
 
 ### 我不想听：小动物反应 GIF
@@ -94,7 +94,11 @@
 </table>
 
 ```text
-做一张 16 帧循环反应 GIF。让蓬松的「动物」幼崽正面看向镜头，然后用一只爪把像玩偶配件一样的两只耳朵摘下来，抛向画面左上角。耳朵旋转出画，幼崽放下爪子，露出满意的神情，再切回双耳完整的第一帧。保持构图、光线和角色造型一致。用米白背景，画面无伤口、字幕或水印。
+制作一个 16 帧的循环反应 GIF，主题是「我不想听」。主角为一只【填写动物】幼崽，毛发写实蓬松，体型圆润。固定正面半身镜头，双爪入画，头顶和左上方留空。背景为无缝米白，使用柔和散射光。
+
+第 1–3 帧：幼崽面无表情，抬起一只前爪。第 4–6 帧：用这只爪把两只耳朵同时取下，像摘下玩偶配件，头部仍完整覆毛。第 7–10 帧：把两只耳朵抛往画面左上角，让它们各自旋转，辅以简短的手绘运动线。第 11–14 帧：耳朵飞出画面，幼崽放下爪子，露出满意的神情。最后两帧保持姿势，然后直接切回双耳完好的首帧。
+
+始终保持角色外形、毛色和光线一致。另一只前爪留在胸口，飞出的耳朵保留原有形状和毛色。整体是无伤害的卡通笑点，画面不出现伤口、文字或水印。
 ```
 
 ### 品牌快闪卡
@@ -118,7 +122,7 @@
 </table>
 
 ```text
-把上传的四格品牌分镜做成短 GIF。从左上到右下依次展示卡片，每次只显示一张。用清晰的切换，让每张卡片停留足够阅读的时间。保留原画、标志和配色。最后停在主视觉卡片上，再回到开头。
+创建一个gif，内容是按顺序参考附图每一格内容生成品牌快闪卡。
 ```
 
 ### 角色走路循环
@@ -135,7 +139,7 @@
 </table>
 
 ```text
-把上传的角色做成原地走路的循环 GIF。固定镜头，让角色按自然步幅交替迈步，双臂随着步伐反向摆动。保持脚底落点在同一条地面基线上，保留角色比例、轮廓和配色。完成一个完整步态后接回起始姿势，不加字幕或水印。
+Turn the uploaded character drawing into a seamless 12-frame idle GIF for a game sprite. Keep the whole character centered on a transparent square canvas with the feet anchored to the same baseline. Let the shoulders rise slightly for the first six frames and settle for the next six. Add one brief blink. Keep the colors, outline, proportions and camera fixed. Match the final pose to the opening pose without a pause. Export a looping GIF with no text or watermark.
 ```
 
 ## 让 GIF 循环更自然
