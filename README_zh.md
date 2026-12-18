@@ -24,6 +24,32 @@
 
 官网也展示了同一吉祥物挥手、点赞等动作。 [查看相关案例](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
 
+**生成结果 · 吉祥物表情包**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-thumbs-up.gif" alt="点赞" width="132"><br>点赞</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-salute.gif" alt="敬礼" width="132"><br>敬礼</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-hello.gif" alt="打招呼" width="132"><br>打招呼</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-heart.gif" alt="举爱心" width="132"><br>举爱心</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-haha.gif" alt="大笑" width="132"><br>大笑</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-cry.gif" alt="大哭" width="132"><br>大哭</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-bow.gif" alt="鞠躬" width="132"><br>鞠躬</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-aha.gif" alt="惊喜" width="132"><br>惊喜</td>
+  </tr>
+</table>
+
+**参考素材**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-heart-mascot.png" alt="吉祥物参考图" width="150"><br>吉祥物参考图</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-logo.png" alt="SurgePix Logo" width="150"><br>SurgePix Logo</td>
+  </tr>
+</table>
+
 ```text
 把上传的吉祥物做成短循环大哭贴纸。角色居中，肩膀以下保持不动。两滴夸张的眼泪先蓄在眼眶，再滑过脸颊，角色眨眼时泪滴消失。结尾回到第一帧的表情。保留角色轮廓、配色和贴纸描边。固定镜头，不加字幕。
 ```

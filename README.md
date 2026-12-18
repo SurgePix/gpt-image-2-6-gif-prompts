@@ -24,6 +24,32 @@ These are reusable prompt templates. Linked examples illustrate the effect or wo
 
 The SurgePix gallery also shows this mascot waving and giving a thumbs-up. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
 
+**Generated GIFs · Mascot sticker pack**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-thumbs-up.gif" alt="Thumbs up" width="132"><br>Thumbs up</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-salute.gif" alt="Salute" width="132"><br>Salute</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-hello.gif" alt="Hello" width="132"><br>Hello</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-heart.gif" alt="Heart" width="132"><br>Heart</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-haha.gif" alt="Laugh" width="132"><br>Laugh</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-cry.gif" alt="Cry" width="132"><br>Cry</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-bow.gif" alt="Bow" width="132"><br>Bow</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-aha.gif" alt="Surprise" width="132"><br>Surprise</td>
+  </tr>
+</table>
+
+**Reference assets**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-heart-mascot.png" alt="Mascot reference" width="150"><br>Mascot reference</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/surgepix-logo.png" alt="SurgePix logo" width="150"><br>SurgePix logo</td>
+  </tr>
+</table>
+
 ```text
 Turn the uploaded mascot into a short, looping crying sticker. Keep it centered and still from the shoulders down. Two oversized tears well up, roll down the cheeks, and disappear as the mascot blinks. Return to the opening expression. Preserve the character’s silhouette, colors, and sticker outline. Keep the camera fixed and leave out captions.
 ```
