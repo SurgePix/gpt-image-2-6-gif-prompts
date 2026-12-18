@@ -14,15 +14,15 @@ These are reusable prompt templates. Linked examples illustrate the effect or wo
 
 | Prompt | Input |
 | --- | --- |
-| [Crying mascot sticker](#crying-mascot-sticker) | Character image |
+| [SurgePix mascot WeChat sticker pack](#surgepix-mascot-wechat-sticker-pack) | Character image |
 | [Basketball shot from a storyboard](#basketball-shot-from-a-storyboard) | Storyboard |
-| [Startled animal reaction](#startled-animal-reaction) | Text |
+| [I'm Not Listening: Animal reaction GIFs](#im-not-listening-animal-reaction-gifs) | Text |
 | [Brand launch reel](#brand-launch-reel) | Grid of brand artwork |
-| [Idle character loop](#idle-character-loop) | Character image |
+| [Character walk cycle](#character-walk-cycle) | Character image |
 
-### Crying mascot sticker
+### SurgePix mascot WeChat sticker pack
 
-The SurgePix gallery also shows this mascot waving and giving a thumbs-up. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
+Use the same mascot reference across the WeChat sticker pack. Replace [ACTION AND EXPRESSION] with one reaction per GIF. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#surgepix-official-mascot-stickers)
 
 **Generated GIFs · Mascot sticker pack**
 
@@ -51,39 +51,91 @@ The SurgePix gallery also shows this mascot waving and giving a thumbs-up. [Watc
 </table>
 
 ```text
-Turn the uploaded mascot into a short, looping crying sticker. Keep it centered and still from the shoulders down. Two oversized tears well up, roll down the cheeks, and disappear as the mascot blinks. Return to the opening expression. Preserve the character’s silhouette, colors, and sticker outline. Keep the camera fixed and leave out captions.
+Use the uploaded mascot as the reference for one looping WeChat sticker. Center the whole character and keep its purple speech-bubble outline, white face, pink cheeks, black limbs, and white sticker border. Use a fixed camera, a transparent background, and no captions. Animate [ACTION AND EXPRESSION] as a single reaction, such as a thumbs-up, salute, wave, heart gesture, laugh, cry, bow, or surprise. Return to the opening pose to close the loop.
 ```
 
 ### Basketball shot from a storyboard
 
 Use your own reference panels to define the order of the poses. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118186300339892472) · [@crayon1267 Original post](https://x.com/crayon1267/status/2118186300339892472)
 
+**GIF previews**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HWVOyYGacAA2RLP.gif" alt="Basketball shot" width="340"><br>Basketball shot</td>
+  </tr>
+</table>
+
+**Reference image**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/basketball-storyboard.jpg" alt="Basketball storyboard" width="260"><br>Basketball storyboard</td>
+  </tr>
+</table>
+
 ```text
 Animate the uploaded basketball storyboard as a short GIF. Follow the reference panels from the wind-up through the release and follow-through. Keep the player’s outfit and proportions consistent. Give the ball a clear arc, keep the camera fixed, and hold briefly on the last pose.
 ```
 
-### Startled animal reaction
+### I'm Not Listening: Animal reaction GIFs
 
-Replace [animal] with the animal you want to animate.
+Text-to-GIF. Replace [animal] with the baby animal you want to animate. The four examples below are by @PixVerse_JP. [View the gallery example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2129093459827126292) · [@PixVerse_JP original post](https://x.com/PixVerse_JP/status/2129093459827126292)
+
+**GIF previews**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HYwPMepa0AAYF4M.gif" alt="Variant 1" width="150"><br>Variant 1</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HYwPM48b0AABn_u.gif" alt="Variant 2" width="150"><br>Variant 2</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HYwPNWNb0AAOUkZ.gif" alt="Variant 3" width="150"><br>Variant 3</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HYwPNxrbEAAIZRW.gif" alt="Variant 4" width="150"><br>Variant 4</td>
+  </tr>
+</table>
 
 ```text
-Create a looping reaction GIF of a fluffy baby [animal] peeking over the edge of a desk. It hears something, turns its head sharply, then looks back at the viewer and blinks. Pause briefly before it settles into the opening pose. Keep the background, camera, and lighting fixed. Leave out captions.
+Create a 16-frame looping reaction GIF of a fluffy baby [animal] facing the camera. It uses one paw to pop off both ears like detachable toy pieces, then tosses them toward the upper left. The ears spin out of frame. The animal lowers its paw, looks pleased, then cuts back to the opening pose with both ears in place. Keep character design, framing, and lighting consistent against an off-white background. Keep it playful and injury-free, with no captions or watermark.
 ```
 
 ### Brand launch reel
 
 Upload artwork in the order you want it to appear. Try four panels for the first pass. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118521104075837700) · [@crayon1267 Original post](https://x.com/crayon1267/status/2118521104075837700)
 
+**GIF previews**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HWZ_RvQaIAAG3gX.gif" alt="Brand launch reel" width="320"><br>Brand launch reel</td>
+  </tr>
+</table>
+
+**Reference image**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/brand-reference.jpg" alt="Brand storyboard reference" width="260"><br>Brand storyboard reference</td>
+  </tr>
+</table>
+
 ```text
 Turn the uploaded four-panel brand storyboard into a short GIF. Show one card at a time in reading order, from top left to bottom right. Use clean cuts and give viewers time to read each card. Preserve the art, logo, and palette. End on the hero card before looping to the first card.
 ```
 
-### Idle character loop
+### Character walk cycle
 
-The gallery’s comparison was made with sprite-gen. The creator did not disclose the underlying model. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118303168325144791) · [@momoai_daily Original post](https://x.com/momoai_daily/status/2118303168325144791)
+These two walk cycles are sprite-gen examples. The underlying model is undisclosed. Use your own character art with the adapted prompt below. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118303168325144791) · [@momoai_daily Original post](https://x.com/momoai_daily/status/2118303168325144791)
+
+**GIF previews**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HWW29n4acAA25Vx.gif" alt="Walk cycle 1" width="185"><br>Walk cycle 1</td>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/HWW5B3TbIAAueYw.gif" alt="Walk cycle 2" width="185"><br>Walk cycle 2</td>
+  </tr>
+</table>
 
 ```text
-Animate the uploaded character as a subtle idle loop. Anchor both feet to the same baseline. Raise the shoulders slightly for an inhale, add one soft blink, and let the shoulders settle back to the opening pose. Keep the silhouette, palette, framing, and camera fixed. Leave out captions and watermarks.
+Animate the uploaded character walking in place in a looping GIF. Use a fixed camera. Alternate left and right steps at an even pace, with the arms swinging opposite the legs. Keep footfalls on the same ground line and preserve the character’s proportions, outline, and colors. Complete a full gait cycle and return to the starting pose. Keep the GIF free of captions and watermarks.
 ```
 
 ## Tips for smoother loops
