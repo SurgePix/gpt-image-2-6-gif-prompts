@@ -80,7 +80,7 @@ Use your own reference panels to define the order of the poses. [Watch the relat
 
 ### I'm Not Listening: Animal reaction GIFs
 
-Text-to-GIF. Replace [animal] with the baby animal you want to animate. The four examples below are by @PixVerse_JP. [View the gallery example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2129093459827126292) · [@PixVerse_JP original post](https://x.com/PixVerse_JP/status/2129093459827126292)
+Text-to-GIF. Replace 【填写动物】 with the baby animal you want to animate. The four examples below are by @PixVerse_JP. [View the gallery example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2129093459827126292) · [@PixVerse_JP original post](https://x.com/PixVerse_JP/status/2129093459827126292)
 
 **GIF previews**
 
@@ -127,7 +127,7 @@ Upload artwork in the order you want it to appear. Try four panels for the first
 
 ### Character walk cycle
 
-These two walk cycles are sprite-gen examples. The underlying model is undisclosed. Use your own character art with the adapted prompt below. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118303168325144791) · [@momoai_daily Original post](https://x.com/momoai_daily/status/2118303168325144791)
+These two walk cycles are sprite-gen examples. The underlying model is undisclosed. The gallery provides a separate idle-animation prompt for use with your own character art. [Watch the related example](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118303168325144791) · [@momoai_daily Original post](https://x.com/momoai_daily/status/2118303168325144791)
 
 **GIF previews**
 

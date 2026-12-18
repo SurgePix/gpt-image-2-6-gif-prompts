@@ -80,7 +80,7 @@ Create one seamlessly looping GIF for a coordinated reaction sticker pack based 
 
 ### 我不想听：小动物反应 GIF
 
-纯文字生成。把「动物」替换成你想要的幼崽角色。下方是 @PixVerse_JP 的四个版本。 [查看官网案例](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2129093459827126292) · [@PixVerse_JP 原帖](https://x.com/PixVerse_JP/status/2129093459827126292)
+纯文字生成。把【填写动物】替换成你想要的幼崽角色。下方是 @PixVerse_JP 的四个版本。 [查看官网案例](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2129093459827126292) · [@PixVerse_JP 原帖](https://x.com/PixVerse_JP/status/2129093459827126292)
 
 **GIF 预览**
 
@@ -127,7 +127,7 @@ Create one seamlessly looping GIF for a coordinated reaction sticker pack based 
 
 ### 角色走路循环
 
-下方是 sprite-gen 的两段走路循环，底层模型未公开。使用自己的角色图可以尝试下面的改写模板。 [查看相关案例](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118303168325144791) · [@momoai_daily 原帖](https://x.com/momoai_daily/status/2118303168325144791)
+下方是 sprite-gen 的两段走路循环，底层模型未公开。下方保留官网的待机动画提示词，可用自己的角色图尝试。 [查看相关案例](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts#2118303168325144791) · [@momoai_daily 原帖](https://x.com/momoai_daily/status/2118303168325144791)
 
 **GIF 预览**
 
