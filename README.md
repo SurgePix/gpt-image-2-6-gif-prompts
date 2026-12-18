@@ -19,6 +19,7 @@ These are reusable prompt templates. Linked examples illustrate the effect or wo
 | [I'm Not Listening: Animal reaction GIFs](#im-not-listening-animal-reaction-gifs) | Text |
 | [Brand launch reel](#brand-launch-reel) | Grid of brand artwork |
 | [Character walk cycle](#character-walk-cycle) | Character image |
+| [Christmas tree GIF with twinkling lights](#christmas-tree-gif-with-twinkling-lights) | Text |
 
 ### SurgePix mascot WeChat sticker pack
 
@@ -140,6 +141,22 @@ These two walk cycles are sprite-gen examples. The underlying model is undisclos
 
 ```text
 Turn the uploaded character drawing into a seamless 12-frame idle GIF for a game sprite. Keep the whole character centered on a transparent square canvas with the feet anchored to the same baseline. Let the shoulders rise slightly for the first six frames and settle for the next six. Add one brief blink. Keep the colors, outline, proportions and camera fixed. Match the final pose to the opening pose without a pause. Export a looping GIF with no text or watermark.
+```
+
+### Christmas tree GIF with twinkling lights
+
+Text-to-GIF. Keep the tree and gifts still while the lights twinkle and snowflakes fall.
+
+**GIF preview**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/2.6/Christmas%20tree%20GIF%20with%20twinkling%20lights%20.gif" alt="Christmas tree GIF with twinkling lights" width="320"><br>Christmas tree GIF with twinkling lights</td>
+  </tr>
+</table>
+
+```text
+Create a seamlessly looping Christmas greeting GIF of a miniature Christmas tree decorated with red ribbons, golden ornaments, warm string lights, and a gold star on top. Place neatly wrapped red and cream gift boxes around its base on a snowy circular platform. Use a charming handcrafted 3D style, a pure white background, and cozy golden lighting. Keep the camera, tree, ornaments, star, gift boxes, and platform completely still. Animate only the string lights gently twinkling and a few delicate snowflakes drifting down in a repeating pattern. Preserve every decoration's shape and position throughout. Leave clean space above and beside the tree for a greeting to be added later. Make the first and last frames connect smoothly. Keep the image text-free.
 ```
 
 ## Tips for smoother loops
