@@ -1,12 +1,12 @@
 # GPT Image 2.6 GIF Prompts
 
+[![SurgePix GPT Image 2.6 GIF prompt gallery preview](assets/gallery-en.gif)](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)
+
 English | [简体中文](README_zh.md)
 
 Copy a prompt to animate a character, turn a still into a reaction sticker, or sequence a storyboard into a short GIF.
 
 **[Explore the interactive GIF gallery on SurgePix](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)**
-
-[![SurgePix GPT Image 2.6 GIF prompt gallery preview](assets/gallery-en.gif)](https://surgepix.ai/resources/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)
 
 ## Copy-ready GIF prompts
 

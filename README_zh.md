@@ -1,12 +1,12 @@
 # GPT Image 2.6 GIF 提示词库
 
+[![SurgePix GPT Image 2.6 GIF 提示词画廊预览](assets/gallery-zh.gif)](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)
+
 [English](README.md) | 简体中文
 
 复制一条提示词，让角色动起来、把静态图做成反应表情包，或把分镜变成一段短 GIF。
 
 **[前往 SurgePix 浏览互动 GIF 案例库](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)**
-
-[![SurgePix GPT Image 2.6 GIF 提示词画廊预览](assets/gallery-zh.gif)](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts)
 
 ## 可复制的 GIF 提示词
 
